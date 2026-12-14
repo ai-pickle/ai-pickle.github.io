@@ -15,11 +15,18 @@
   var q = new URLSearchParams(location.search);
   var f = document.createElement('iframe');
   f.id = 'frame';
-  f.src = q.get('url') || '/';
   f.width = q.get('w') || '1280';
   f.height = q.get('h') || '800';
   f.setAttribute('scrolling', 'no');
   f.setAttribute('title', 'preview');
+  f.addEventListener('load', function () {
+    if (q.get('fix') === '1') {
+      try {
+        f.contentDocument.documentElement.style.overflow = 'hidden';
+      } catch (e) {}
+    }
+  });
+  f.src = q.get('url') || '/';
   document.body.appendChild(f);
 </script>
 </body>

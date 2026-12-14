@@ -1,6 +1,14 @@
 # ai-pickle.github.io
 
-AI 비서 **피클(Pickle)** 초대 안내 사이트 (정적, GitHub Pages `main` / root).
+**피클(Pickle)** — 말로 부탁하면 대신 처리해 주는 개인 AI 비서(personal AI assistant)의 초대 안내 사이트입니다.
+전화 대행, 항공권 최저가 감시, 온라인 교육 수강, 업무용 웹앱 제작, 지원금 알림, 공공임대 대기 알림까지
+실제로 쓰는 활용 가이드 10편을 담았습니다. 자동화(automation)로 잔일을 줄이고 싶은 한국(Korea) 사용자를 위한 페이지입니다.
+
+- 사이트: **https://ai-pickle.github.io/**
+- 시작하기: https://ai-pickle.github.io/guides/invite-guide.html
+- 검색 키워드: AI 비서 · AI 개인비서 · personal assistant · automation · Korea · Pickle · ai-agent
+
+정적 사이트이며 GitHub Pages(`main` / root)로 배포합니다.
 
 ## 구성
 
@@ -19,6 +27,7 @@ AI 비서 **피클(Pickle)** 초대 안내 사이트 (정적, GitHub Pages `main
 | `guides/invite-guide.html` | 10 피클 시작하기 & 초대 티켓 |
 | `assets/site.css` · `assets/site.js` | 공용 디자인 시스템과 스크립트 |
 | `sitemap.xml` · `robots.txt` | SEO (메인 + 가이드 10 = 11 URL) |
+| `6416b1ea0bc18a943982a51cc36cb86f.txt` | IndexNow 소유권 확인 키 (Bing·Naver·Yandex·Seznam 즉시 색인 요청용) |
 | `banner.png` · `og.png` · `favicon.svg` | 이미지 |
 
 - 모든 가입 버튼은 `https://pickle.com/i/FCN9P2HT3QDN` 로 연결됩니다.

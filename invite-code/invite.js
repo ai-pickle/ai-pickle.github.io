@@ -5,7 +5,7 @@
   var codeEl = document.getElementById('inviteCode');
   var feedback = document.getElementById('copyFeedback');
   var FALLBACK_MSG = '자동 복사가 막혔어요. 코드가 선택됐으니 길게 눌러 복사하거나 Ctrl+C를 눌러 주세요.';
-  var CODE_DONE_MSG = '복사 완료! 초대 링크(pickle.com/i/WNF8F434XM4N)를 열어 가입을 마치면 전체 초기화 티켓이 들어옵니다.';
+  var CODE_DONE_MSG = '복사 완료! 초대 코드를 붙여넣거나 초대 코드로 바로 가입하기 버튼을 누르면 전체 초기화 티켓이 들어옵니다.';
   var LINK_DONE_MSG = '초대 링크 복사 완료! 붙여넣어 열면 가입 안내가 나옵니다.';
 
   function selectCode() {

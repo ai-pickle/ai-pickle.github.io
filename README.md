@@ -29,13 +29,18 @@
 | `guides/invite-guide.html` | 10 피클 시작하기 & 초대 티켓 |
 | `muse/index.html` | 뮤즈(Muse) 초대 코드 5NINXE 안내 — 코드 복사·입력 경로·FAQ |
 | `assets/site.css` · `assets/site.js` | 공용 디자인 시스템과 스크립트 (+ 유입 `?ref=`·클릭 추적) |
+| `assets/poster.css` | 공용 포스터 카드(3D 프레임)·강조 버튼 스타일 |
+| `assets/home.css` · `assets/home-copy.js` | 메인 페이지 전용 히어로·초대 코드 칩·가치 카드·대가성 고지·대화 예시 스타일과 코드 복사 |
 | `sitemap.xml` · `robots.txt` | SEO (메인 + 뮤즈 + 초대 코드 + 초대 코드 나눔 + 가이드 10 = 14 URL) |
 | `6416b1ea0bc18a943982a51cc36cb86f.txt` | IndexNow 소유권 확인 키 (Bing·Naver·Yandex·Seznam 즉시 색인 요청용) |
-| `banner.png` · `og.png` · `favicon.svg` | 이미지 |
+| `poster.png` · `poster.webp` · `invite-code/poster.*` · `invite-share/poster.*` | 세 페이지 대표 포스터(OG + 상단 배너). OG에는 1024×1024 PNG, 페이지에는 WebP |
+| `banner.png` · `og.png` · `favicon.svg` | 이미지 (가이드 페이지 OG 등) |
 
-- 메인 페이지(`/`)의 모든 가입 버튼은 `https://pickle.com/i/FCN9P2HT3QDN` 로 연결됩니다.
-- 초대 코드 페이지(`/invite-code/`)의 모든 가입 버튼은 `https://pickle.com/i/WNF8F434XM4N` 로 연결됩니다.
-- 초대 코드 나눔 페이지(`/invite-share/`)의 모든 가입 버튼은 `https://pickle.com/i/FZTWTR6BV69N` 로 연결됩니다. 세 페이지의 코드는 섞이지 않습니다.
+- 메인 페이지(`/`)의 모든 가입 버튼(`지금 무료로 시작하기 →`)은 `https://pickle.com/i/FCN9P2HT3QDN` 로 연결됩니다.
+- 초대 코드 페이지(`/invite-code/`)의 모든 가입 버튼(`초대 코드로 바로 가입하기 →`)은 `https://pickle.com/i/WNF8F434XM4N` 로 연결됩니다.
+- 초대 코드 나눔 페이지(`/invite-share/`)의 모든 가입 버튼(`지금 무료로 시작하기 →`)은 `https://pickle.com/i/FZTWTR6BV69N` 로 연결됩니다. 세 페이지의 코드는 섞이지 않습니다.
+- 페이지 본문에는 가입 URL 원문을 길게 적지 않고 버튼·코드 칩으로만 연결합니다 (`href`와 복사 버튼의 속성값은 그대로 유지).
+- 메인·초대 코드 나눔 페이지에는 대가성 고지를 함께 두었습니다.
 - 페이지는 개인정보 없이 일반화한 시나리오만 담습니다.
 
 ## 유입·클릭 추적 (쿠키 없음, 집계 전용)

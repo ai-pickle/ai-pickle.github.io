@@ -1,0 +1,63 @@
+/* ==========================================================================
+   Invite poster card — shared 3D framed poster (/, /invite-code/, /invite-share/)
+   Override --pc-glow / --pc-shadow per page to match the page palette.
+   ========================================================================== */
+
+.poster-card{
+  --pc-glow:rgba(255,105,150,.36);
+  --pc-shadow:rgba(255,61,119,.42);
+  position:relative;
+  display:block;
+  width:min(100%,420px);
+  margin-inline:auto;
+  border-radius:30px;
+  background:#fff;
+  isolation:isolate;
+  transform:perspective(1500px) rotateY(-7deg) rotateX(2.5deg) rotateZ(.4deg);
+  box-shadow:
+    0 48px 84px -40px rgba(48,18,54,.48),
+    0 26px 54px -30px var(--pc-shadow);
+  transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s ease;
+  -webkit-tap-highlight-color:transparent;
+}
+.poster-card::before{
+  content:"";position:absolute;z-index:-1;inset:-8px;border-radius:38px;
+  background:radial-gradient(closest-side,var(--pc-glow),rgba(255,255,255,0) 78%);
+  filter:blur(14px);pointer-events:none;
+}
+.poster-card picture,.poster-card img{display:block}
+.poster-card img{
+  width:100%;height:auto;border-radius:30px;
+  border:1px solid rgba(255,255,255,.85);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.65);
+}
+.poster-card:hover,.poster-card:focus-visible{
+  transform:perspective(1500px) rotateY(0deg) rotateX(0deg) translateY(-4px) scale(1.012);
+  box-shadow:
+    0 60px 100px -44px rgba(48,18,54,.52),
+    0 32px 62px -30px var(--pc-shadow);
+}
+.poster-hint{
+  margin-top:16px;text-align:center;
+  font-size:11.5px;font-weight:700;color:var(--muted-2);letter-spacing:-.01em;
+}
+
+/* ---------- primary CTA with soft sheen ---------- */
+.btn-glow{
+  position:relative;
+  box-shadow:0 22px 44px -16px rgba(255,61,119,.74),inset 0 1px 0 rgba(255,255,255,.45);
+}
+.btn-glow::after{
+  content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+  background:linear-gradient(180deg,rgba(255,255,255,.3) 0%,rgba(255,255,255,0) 54%);
+}
+.btn-glow:hover{transform:translateY(-2px);box-shadow:0 28px 52px -18px rgba(255,61,119,.82),inset 0 1px 0 rgba(255,255,255,.5)}
+
+@media (max-width:899px){
+  .poster-card{transform:none;width:min(100%,360px)}
+  .poster-card:hover,.poster-card:focus-visible{transform:translateY(-2px)}
+}
+
+@media (prefers-reduced-motion:reduce){
+  .poster-card,.poster-card:hover,.poster-card:focus-visible{transition:none;transform:none}
+}

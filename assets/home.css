@@ -1,0 +1,119 @@
+/* ==========================================================================
+   Main landing (/) — hero poster layout, invite code chip, value cards,
+   affiliate disclosure, chat demo section.
+   Layered on assets/site.css + assets/poster.css
+   ========================================================================== */
+
+/* ---------- hero ---------- */
+.hero-mn{padding-top:18px;align-items:center}
+.hero-mn .badge{margin-bottom:2px}
+.hero-mn h1{margin-top:14px}
+.hero-mn .hero-lead{max-width:35ch}
+.hero-mn .cta-row{margin-top:22px}
+.hero-mn .cta-note{margin-top:10px}
+.hero-poster{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:0}
+.hero-poster .poster-card{--pc-glow:rgba(255,110,155,.4);--pc-shadow:rgba(255,61,119,.45)}
+
+/* ---------- invite code chip ---------- */
+.code-chip{
+  display:inline-flex;align-items:center;gap:9px;
+  margin-top:20px;padding:7px 7px 7px 14px;
+  border-radius:999px;
+  background:#fff;
+  border:1.5px dashed rgba(255,61,119,.45);
+  box-shadow:0 16px 32px -20px rgba(255,61,119,.6),inset 0 1px 0 #fff;
+  max-width:100%;
+}
+.cc-label{
+  flex:none;font-size:11px;font-weight:800;letter-spacing:.02em;color:var(--pink);
+  background:#fff0f5;border:1px solid rgba(255,61,119,.18);border-radius:999px;padding:4px 9px;white-space:nowrap;
+}
+.cc-code{
+  font-family:"SFMono-Regular",ui-monospace,Menlo,Consolas,"Liberation Mono",monospace;
+  font-size:clamp(16.5px,4.5vw,21px);font-weight:800;letter-spacing:.055em;color:var(--ink);
+  -webkit-user-select:all;user-select:all;cursor:copy;white-space:nowrap;
+}
+.cc-copy{
+  flex:none;display:inline-flex;align-items:center;gap:5px;
+  height:38px;padding:0 13px;border-radius:999px;border:0;cursor:pointer;
+  font-family:inherit;font-size:12.5px;font-weight:800;letter-spacing:-.02em;
+  color:#fff;background:linear-gradient(135deg,#ff7ba5 0%,var(--pink) 100%);
+  box-shadow:0 10px 20px -12px rgba(255,61,119,.85),inset 0 1px 0 rgba(255,255,255,.4);
+  transition:transform .16s ease,box-shadow .16s ease,background .16s ease;
+  -webkit-tap-highlight-color:transparent;white-space:nowrap;
+}
+.cc-copy:hover{transform:translateY(-1px);box-shadow:0 14px 24px -12px rgba(255,61,119,.9),inset 0 1px 0 rgba(255,255,255,.4)}
+.cc-copy.done{
+  background:linear-gradient(135deg,#1fd3a6,#0ea57f);
+  box-shadow:0 10px 20px -12px rgba(14,165,127,.85),inset 0 1px 0 rgba(255,255,255,.4);
+}
+.cc-copy svg{width:14px;height:14px;flex:none}
+.cc-feedback{min-height:18px;margin-top:6px;font-size:12.3px;font-weight:800;color:#0e9b79;letter-spacing:-.01em;line-height:1.5}
+.cc-feedback.is-warn{color:#b57a00}
+
+/* ---------- value 3-line cards ---------- */
+.mn-values{display:grid;gap:10px;margin-top:24px}
+.mn-value{
+  display:flex;align-items:center;gap:13px;
+  padding:14px 16px;border-radius:18px;
+  background:rgba(255,255,255,.92);
+  border:1px solid var(--line);
+  box-shadow:var(--shadow-sm);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.mn-value:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:rgba(255,61,119,.22)}
+.mv-ico{
+  flex:none;width:42px;height:42px;border-radius:14px;display:grid;place-items:center;
+  font-size:19px;line-height:1;background:linear-gradient(150deg,#fff1f6,#ffe1eb);
+  box-shadow:inset 0 1px 0 #fff,0 8px 16px -12px rgba(255,61,119,.6);
+}
+.mn-value h3{font-size:15.5px;letter-spacing:-.03em;line-height:1.3}
+.mn-value p{margin-top:3px;font-size:12.8px;letter-spacing:-.015em;color:var(--muted);line-height:1.5}
+
+/* ---------- affiliate disclosure ---------- */
+.mn-notice{
+  display:flex;align-items:flex-start;gap:10px;margin-top:22px;
+  background:#fffbea;border:1px solid #f2d58a;border-left:4px solid #e0a400;
+  border-radius:14px;padding:12px 14px;box-shadow:var(--shadow-sm);
+}
+.mn-notice-ico{
+  flex:none;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;
+  background:#e0a400;color:#fff;font-size:12.5px;font-weight:800;line-height:1;margin-top:1px;
+}
+.mn-notice p{font-size:11.8px;line-height:1.65;color:#5a4a1a;letter-spacing:-.01em}
+.mn-notice p b{color:#3f3310;font-weight:800}
+
+/* ---------- chat demo section ---------- */
+.demo{display:grid;gap:22px;align-items:center}
+.demo-copy h2{margin-top:12px;font-size:clamp(23px,5.8vw,36px);letter-spacing:-.04em;line-height:1.3}
+.demo-copy .eyebrow{letter-spacing:.14em}
+.demo-copy > p{margin-top:11px;font-size:15px;color:var(--muted);line-height:1.66;letter-spacing:-.015em;max-width:36rem}
+.demo-copy > p b{color:var(--ink-2);font-weight:800}
+.demo-points{margin-top:16px}
+.demo .hero-art{min-width:0}
+
+/* ---------- small screens: keep header CTA on one line ---------- */
+@media (max-width:430px){
+  .site-header .btn-sm{padding:0 14px;font-size:13px;--h:42px}
+  .site-header .brand{font-size:15.5px;gap:8px}
+}
+
+@media (min-width:520px){
+  .code-chip{gap:11px;padding:8px 8px 8px 16px}
+}
+@media (min-width:640px){
+  .mn-values{grid-template-columns:repeat(3,1fr);gap:12px}
+}
+@media (min-width:900px){
+  .hero-mn{padding-top:40px;padding-bottom:10px;gap:clamp(30px,4vw,60px)}
+  .hero-mn h1{font-size:clamp(42px,4.1vw,56px)}
+  .mn-values{margin-top:30px}
+  .mn-value{padding:16px 18px}
+  .mn-notice{margin-top:26px}
+  .demo{grid-template-columns:1fr 1fr;gap:clamp(30px,4vw,64px)}
+  .demo .float-card{display:block;right:-18px;bottom:-46px}
+}
+@media (min-width:1100px){
+  .hero-mn{padding-top:52px}
+  .demo .chat{transform:translateY(-4px)}
+}

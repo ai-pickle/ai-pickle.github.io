@@ -6,8 +6,13 @@
 body.invite-code{background:var(--bg)}
 
 /* ---------- hero ---------- */
-.invite-hero{padding-top:30px;padding-bottom:4px;max-width:900px;text-align:center}
+.invite-hero{padding-top:30px;padding-bottom:4px;max-width:var(--wrap);text-align:center}
 .invite-hero .badge{margin-inline:auto}
+.ih-head{max-width:46rem;margin:0 auto}
+.ih-stage{display:grid;gap:22px;align-items:center;margin-top:26px}
+.ih-stage .invite-card{margin:0 auto}
+.ih-poster{min-width:0}
+.ih-poster .poster-card{--pc-glow:rgba(150,110,255,.4);--pc-shadow:rgba(150,60,190,.45)}
 .invite-hero h1{margin-top:18px;font-size:clamp(29px,8.2vw,56px);line-height:1.2;letter-spacing:-.045em}
 .invite-hero h1 .hl{
   position:relative;display:inline-block;white-space:nowrap;
@@ -94,10 +99,20 @@ body.invite-code{background:var(--bg)}
 .invite-code .sticky-cta .ic-sticky-row .btn{width:auto;flex:1;--h:52px;font-size:15px;padding:0 12px}
 .invite-code .sticky-cta .ic-sticky-row .btn-ghost{flex:0 0 auto;padding:0 16px;background:#fff}
 
+/* ---------- small screens: keep header CTA on one line ---------- */
+@media (max-width:430px){
+  .invite-code .site-header .btn-sm{padding:0 12px;font-size:12.3px;--h:42px}
+  .invite-code .site-header .brand{font-size:15px;gap:7px}
+}
+
 /* ---------- responsive ---------- */
 @media (min-width:560px){
   .ic-btns{grid-template-columns:1fr 1fr}
   .invite-final-btns{flex-direction:row;align-items:center}
+}
+@media (min-width:980px){
+  .invite-hero{padding-top:44px}
+  .ih-stage{grid-template-columns:minmax(0,1fr) 400px;gap:44px;margin-top:34px}
 }
 @media (min-width:900px){
   .invite-hero{padding-top:46px}

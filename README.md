@@ -36,9 +36,9 @@
 | `poster.png` · `poster.webp` · `invite-code/poster.*` · `invite-share/poster.*` | 세 페이지 대표 포스터(OG + 상단 배너). OG에는 1024×1024 PNG, 페이지에는 WebP |
 | `banner.png` · `og.png` · `favicon.svg` | 이미지 (가이드 페이지 OG 등) |
 
-- 메인 페이지(`/`)의 모든 가입 버튼(`지금 무료로 시작하기 →`)은 `https://pickle.com/i/FCN9P2HT3QDN` 로 연결됩니다.
-- 초대 코드 페이지(`/invite-code/`)의 모든 가입 버튼(`초대 코드로 바로 가입하기 →`)은 `https://pickle.com/i/WNF8F434XM4N` 로 연결됩니다.
-- 초대 코드 나눔 페이지(`/invite-share/`)의 모든 가입 버튼(`지금 무료로 시작하기 →`)은 `https://pickle.com/i/FZTWTR6BV69N` 로 연결됩니다. 세 페이지의 코드는 섞이지 않습니다.
+- 메인 페이지(`/`)의 모든 가입 버튼(`가입하기 →`)은 `https://pickle.com/i/FCN9P2HT3QDN` 로 연결됩니다.
+- 초대 코드 페이지(`/invite-code/`)의 모든 가입 버튼(`가입하기 →`)은 `https://pickle.com/i/WNF8F434XM4N` 로 연결됩니다.
+- 초대 코드 나눔 페이지(`/invite-share/`)의 모든 가입 버튼(`가입하기 →`)은 `https://pickle.com/i/FZTWTR6BV69N` 로 연결됩니다. 세 페이지의 코드는 섞이지 않습니다.
 - 세 페이지 모두 화면에 초대 코드를 적지 않고, 가입 버튼(`<a href="https://pickle.com/i/…">`) 한 번으로 초대 링크가 열립니다. 코드 복사·링크 복사 버튼은 두지 않습니다.
 - 메인·초대 코드 나눔 페이지에는 대가성 고지를 함께 두었습니다.
 - 페이지는 개인정보 없이 일반화한 시나리오만 담습니다.
@@ -56,7 +56,7 @@
 
 - 페이지: https://ai-pickle.github.io/invite-code/ — 초대 코드 `WNF8F434XM4N`, 가입 링크 `https://pickle.com/i/WNF8F434XM4N`
 - 메인 페이지(`/`, `FCN9P2HT3QDN`)와 완전히 분리된 별도 페이지입니다. 제목·설명·FAQ·구성 문구를 페이지별로 다르게 썼고, canonical은 각자 자기 주소를 가리킵니다.
-- 화면에는 초대 코드를 쓰지 않고 `초대 코드로 바로 가입하기 →` 버튼만 둡니다. 초대 링크 클릭(`pickle_invite2_click`)은 `?ref=` 유입 출처와 함께 `ai-pickle-stats`에 집계됩니다.
+- 화면에는 초대 코드를 쓰지 않고 `가입하기 →` 버튼만 둡니다. 초대 링크 클릭(`pickle_invite2_click`)은 `?ref=` 유입 출처와 함께 `ai-pickle-stats`에 집계됩니다.
 - 메인 페이지 푸터에서 작은 링크로 서로 연결되어 있습니다.
 
 ## 피클 초대 코드 나눔 페이지 (`/invite-share/`)
@@ -64,7 +64,7 @@
 - 페이지: https://ai-pickle.github.io/invite-share/ — 초대 코드 `FZTWTR6BV69N`, 가입 링크 `https://pickle.com/i/FZTWTR6BV69N`
 - 메인(`/`)·초대 코드(`/invite-code/`) 페이지와 완전히 분리된 별도 페이지입니다. 제목·설명·본문·OG 이미지·FAQ 7문항을 페이지별로 새로 썼고, canonical은 자기 주소를 가리킵니다.
 - 맨 위에 대가성·유의 고지(공식 페이지 아님·초대한 사람과 가입한 사람 모두 티켓 지급·장수는 앱 초대 화면 기준)를 두었고, 모든 초대 링크는 새 창(`target="_blank" rel="noopener noreferrer"`)으로 엽니다.
-- 화면에는 초대 코드를 쓰지 않고 `지금 무료로 시작하기 →` 버튼만 둡니다. 초대 링크 클릭(`pickle_invite3_click`)은 `?ref=` 유입 출처와 함께 `ai-pickle-stats`에 집계됩니다.
+- 화면에는 초대 코드를 쓰지 않고 `가입하기 →` 버튼만 둡니다. 초대 링크 클릭(`pickle_invite3_click`)은 `?ref=` 유입 출처와 함께 `ai-pickle-stats`에 집계됩니다.
 - 메인·초대 코드 페이지 푸터에서 작은 링크로 연결되어 있습니다.
 
 ## 뮤즈(Muse) 초대 코드

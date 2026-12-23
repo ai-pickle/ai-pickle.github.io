@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Main landing (/) — hero poster layout, invite code chip, value cards,
+   Main landing (/) — hero poster layout, value cards,
    affiliate disclosure, chat demo section.
    Layered on assets/site.css + assets/poster.css
    ========================================================================== */
@@ -13,43 +13,6 @@
 .hero-mn .cta-note{margin-top:10px}
 .hero-poster{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:0}
 .hero-poster .poster-card{--pc-glow:rgba(255,110,155,.4);--pc-shadow:rgba(255,61,119,.45)}
-
-/* ---------- invite code chip ---------- */
-.code-chip{
-  display:inline-flex;align-items:center;gap:9px;
-  margin-top:20px;padding:7px 7px 7px 14px;
-  border-radius:999px;
-  background:#fff;
-  border:1.5px dashed rgba(255,61,119,.45);
-  box-shadow:0 16px 32px -20px rgba(255,61,119,.6),inset 0 1px 0 #fff;
-  max-width:100%;
-}
-.cc-label{
-  flex:none;font-size:11px;font-weight:800;letter-spacing:.02em;color:var(--pink);
-  background:#fff0f5;border:1px solid rgba(255,61,119,.18);border-radius:999px;padding:4px 9px;white-space:nowrap;
-}
-.cc-code{
-  font-family:"SFMono-Regular",ui-monospace,Menlo,Consolas,"Liberation Mono",monospace;
-  font-size:clamp(16.5px,4.5vw,21px);font-weight:800;letter-spacing:.055em;color:var(--ink);
-  -webkit-user-select:all;user-select:all;cursor:copy;white-space:nowrap;
-}
-.cc-copy{
-  flex:none;display:inline-flex;align-items:center;gap:5px;
-  height:38px;padding:0 13px;border-radius:999px;border:0;cursor:pointer;
-  font-family:inherit;font-size:12.5px;font-weight:800;letter-spacing:-.02em;
-  color:#fff;background:linear-gradient(135deg,#ff7ba5 0%,var(--pink) 100%);
-  box-shadow:0 10px 20px -12px rgba(255,61,119,.85),inset 0 1px 0 rgba(255,255,255,.4);
-  transition:transform .16s ease,box-shadow .16s ease,background .16s ease;
-  -webkit-tap-highlight-color:transparent;white-space:nowrap;
-}
-.cc-copy:hover{transform:translateY(-1px);box-shadow:0 14px 24px -12px rgba(255,61,119,.9),inset 0 1px 0 rgba(255,255,255,.4)}
-.cc-copy.done{
-  background:linear-gradient(135deg,#1fd3a6,#0ea57f);
-  box-shadow:0 10px 20px -12px rgba(14,165,127,.85),inset 0 1px 0 rgba(255,255,255,.4);
-}
-.cc-copy svg{width:14px;height:14px;flex:none}
-.cc-feedback{min-height:18px;margin-top:6px;font-size:12.3px;font-weight:800;color:#0e9b79;letter-spacing:-.01em;line-height:1.5}
-.cc-feedback.is-warn{color:#b57a00}
 
 /* ---------- value 3-line cards ---------- */
 .mn-values{display:grid;gap:10px;margin-top:24px}
@@ -98,9 +61,6 @@
   .site-header .brand{font-size:15.5px;gap:8px}
 }
 
-@media (min-width:520px){
-  .code-chip{gap:11px;padding:8px 8px 8px 16px}
-}
 @media (min-width:640px){
   .mn-values{grid-template-columns:repeat(3,1fr);gap:12px}
 }

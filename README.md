@@ -2,7 +2,7 @@
 
 **피클(Pickle)** — 말로 부탁하면 대신 처리해 주는 개인 AI 비서(personal AI assistant)의 초대 안내 사이트입니다.
 전화 대행, 항공권 최저가 감시, 온라인 교육 수강, 업무용 웹앱 제작, 지원금 알림, 공공임대 대기 알림까지
-실제로 쓰는 활용 가이드 10편을 담았습니다. 자동화(automation)로 잔일을 줄이고 싶은 한국(Korea) 사용자를 위한 페이지입니다.
+실제로 쓰는 활용 가이드 10편과 초대·가입 가이드 4편을 담았습니다. 자동화(automation)로 잔일을 줄이고 싶은 한국(Korea) 사용자를 위한 페이지입니다.
 
 - 사이트: **https://ai-pickle.github.io/**
 - 시작하기: https://ai-pickle.github.io/guides/invite-guide.html
@@ -27,11 +27,15 @@
 | `guides/car-care.html` | 08 자동차 검사·보험 만기 관리 |
 | `guides/document-help.html` | 09 문서·엑셀 정리와 보고서 초안 |
 | `guides/invite-guide.html` | 10 피클 시작하기 & 초대 티켓 |
+| `guides/pickle-invite-code.html` | 11 피클 초대코드 사용법 (초대 링크·코드 차이, 티켓 조건) |
+| `guides/pickle-signup.html` | 12 피클 AI 가입 방법 (앱 설치부터 문자 인증까지) |
+| `guides/pickle-reset-ticket.html` | 13 피클 초기화 티켓 정리 (전체·절반 차이와 받는 법) |
+| `guides/muse-invite-code.html` | 14 Meta 뮤즈 초대코드 사용법 (48시간 안에 입력) |
 | `muse/index.html` | 뮤즈(Muse) 초대 코드 5NINXE 안내 — 코드 복사·입력 경로·FAQ |
 | `assets/site.css` · `assets/site.js` | 공용 디자인 시스템과 스크립트 (+ 유입 `?ref=`·클릭 추적) |
 | `assets/poster.css` | 공용 포스터 카드(3D 프레임)·강조 버튼 스타일 |
 | `assets/home.css` | 메인 페이지 전용 히어로·가치 카드·대가성 고지·대화 예시 스타일 |
-| `sitemap.xml` · `robots.txt` | SEO (메인 + 뮤즈 + 초대 코드 + 초대 코드 나눔 + 가이드 10 = 14 URL) |
+| `sitemap.xml` · `robots.txt` | SEO (메인 + 뮤즈 + 초대 코드 + 초대 코드 나눔 + 가이드 14 = 18 URL) |
 | `6416b1ea0bc18a943982a51cc36cb86f.txt` | IndexNow 소유권 확인 키 (Bing·Naver·Yandex·Seznam 즉시 색인 요청용) |
 | `poster.png` · `poster.webp` · `invite-code/poster.*` · `invite-share/poster.*` | 세 페이지 대표 포스터(OG + 상단 배너). OG에는 1024×1024 PNG, 페이지에는 WebP |
 | `banner.png` · `og.png` · `favicon.svg` | 이미지 (가이드 페이지 OG 등) |

@@ -560,3 +560,25 @@ ul,ol{margin:0;padding:0}
   *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
   .rv{opacity:1;transform:none}
 }
+
+
+/* ---------- guide mid CTA (실전 가이드 중간) ---------- */
+.g-mid{
+  margin-top:clamp(34px,7vw,46px);display:grid;gap:14px;
+  background:linear-gradient(120deg,#fff2f6 0%,#fff9f6 52%,#eafaf5 100%);
+  border:1px solid rgba(255,61,119,.18);border-radius:20px;padding:20px 18px;
+  box-shadow:var(--shadow-sm);
+}
+.g-mid .gm-tag{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:800;color:var(--pink);background:#fff;border:1px solid rgba(255,61,119,.22);border-radius:999px;padding:4px 10px}
+.g-mid h3{margin-top:10px;font-size:clamp(17px,4.4vw,20px);letter-spacing:-.035em;line-height:1.35}
+.g-mid .gm-txt p{margin-top:6px;font-size:13.4px;line-height:1.62;color:var(--ink-2);letter-spacing:-.015em}
+.g-mid .gm-txt p b{font-weight:800;color:var(--ink)}
+.g-mid .btn{width:100%;--h:52px;font-size:15.5px;padding:0 22px}
+.g-mid .gm-note{font-size:11px;line-height:1.55;color:var(--muted-2);letter-spacing:-.01em}
+@media (min-width:640px){
+  .g-mid{grid-template-columns:1fr auto;grid-template-areas:"txt act" "note note";gap:14px 22px;align-items:center;padding:22px 24px}
+  .g-mid .gm-txt{grid-area:txt}
+  .g-mid .gm-act{grid-area:act}
+  .g-mid .gm-note{grid-area:note}
+  .g-mid .btn{width:auto;min-width:224px}
+}

@@ -40,7 +40,7 @@
 | `poster.png` · `poster.webp` · `invite-code/poster.*` · `invite-share/poster.*` | 세 페이지 대표 포스터(OG + 상단 배너). OG에는 1024×1024 PNG, 페이지에는 WebP |
 | `banner.png` · `og.png` · `favicon.svg` | 이미지 (가이드 페이지 OG 등) |
 
-- 메인 페이지(`/`)의 모든 가입 버튼(`가입하기 →`)은 `https://pickle.com/i/FCN9P2HT3QDN` 로 연결됩니다.
+- 메인 페이지(`/`)의 가입 버튼(`가입하기 →`)은 열린 초대 링크 `https://pickle.com/i/WNF8F434XM4N` · `https://pickle.com/i/FZTWTR6BV69N` 로 연결됩니다. (2027-01-02: `FCN9P2HT3QDN` 초대장 0/5 소진으로 마감 → 링크 전환)
 - 초대 코드 페이지(`/invite-code/`)의 모든 가입 버튼(`가입하기 →`)은 `https://pickle.com/i/WNF8F434XM4N` 로 연결됩니다.
 - 초대 코드 나눔 페이지(`/invite-share/`)의 모든 가입 버튼(`가입하기 →`)은 `https://pickle.com/i/FZTWTR6BV69N` 로 연결됩니다. 세 페이지의 코드는 섞이지 않습니다.
 - 세 페이지 모두 화면에 초대 코드를 적지 않고, 가입 버튼(`<a href="https://pickle.com/i/…">`) 한 번으로 초대 링크가 열립니다. 코드 복사·링크 복사 버튼은 두지 않습니다.
@@ -50,7 +50,7 @@
 ## 유입·클릭 추적 (쿠키 없음, 집계 전용)
 
 - `assets/site.js`: `?ref=`(또는 `utm_source`) → 없으면 `document.referrer` 도메인 → 없으면 `direct`. 유입 출처는 `sessionStorage`에만 잠깐 보관해 `/` → `/guides/*` 이동에도 유지됩니다.
-- 이벤트: 페이지뷰(`pv`), 피클 초대 링크 클릭 — 메인 `pickle_invite_click`(FCN9P2HT3QDN) / 초대 코드 페이지 `pickle_invite2_click`(WNF8F434XM4N) / 초대 코드 나눔 페이지 `pickle_invite3_click`(FZTWTR6BV69N), 뮤즈 코드 복사(`muse_copy`), 뮤즈 가입 링크 클릭(`muse_join_click`). 피클 초대 페이지들은 이벤트 키와 페이지 키(`/`, `/invite-code/`, `/invite-share/`)가 분리되어 집계가 섞이지 않습니다.
+- 이벤트: 페이지뷰(`pv`), 피클 초대 링크 클릭 — 메인 `pickle_invite_click`(WNF8F434XM4N·FZTWTR6BV69N) / 초대 코드 페이지 `pickle_invite2_click`(WNF8F434XM4N) / 초대 코드 나눔 페이지 `pickle_invite3_click`(FZTWTR6BV69N), 뮤즈 코드 복사(`muse_copy`), 뮤즈 가입 링크 클릭(`muse_join_click`). 피클 초대 페이지들은 이벤트 키와 페이지 키(`/`, `/invite-code/`, `/invite-share/`)가 분리되어 집계가 섞이지 않습니다.
 - 집계 서버: 별도 Cloudflare Worker `ai-pickle-stats` + KV `ai-pickle-stats-kv` (`https://ai-pickle-stats.money-kr.workers.dev/`). 디픽·hn-puls와 서버·저장소를 공유하지 않습니다.
 - 쿠키·IP·브라우저 정보·개인정보를 저장하지 않으며, 하루 단위 합계만 보관합니다. DNT(Do Not Track) 브라우저에서는 전송하지 않습니다.
 - 집계 확인: https://ai-pickle-stats.money-kr.workers.dev/ (JSON: `/stats`)
@@ -59,7 +59,7 @@
 ## 피클 초대 코드 페이지 (`/invite-code/`)
 
 - 페이지: https://ai-pickle.github.io/invite-code/ — 초대 코드 `WNF8F434XM4N`, 가입 링크 `https://pickle.com/i/WNF8F434XM4N`
-- 메인 페이지(`/`, `FCN9P2HT3QDN`)와 완전히 분리된 별도 페이지입니다. 제목·설명·FAQ·구성 문구를 페이지별로 다르게 썼고, canonical은 각자 자기 주소를 가리킵니다.
+- 메인 페이지(`/`, `WNF8F434XM4N`·`FZTWTR6BV69N`)와 완전히 분리된 별도 페이지입니다. 제목·설명·FAQ·구성 문구를 페이지별로 다르게 썼고, canonical은 각자 자기 주소를 가리킵니다.
 - 화면에는 초대 코드를 쓰지 않고 `가입하기 →` 버튼만 둡니다. 초대 링크 클릭(`pickle_invite2_click`)은 `?ref=` 유입 출처와 함께 `ai-pickle-stats`에 집계됩니다.
 - 메인 페이지 푸터에서 작은 링크로 서로 연결되어 있습니다.
 

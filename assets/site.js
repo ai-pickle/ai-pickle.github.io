@@ -154,7 +154,7 @@
     var invite = t.closest('a[href*="pickle.com/i/"]');
     if (invite) {
       // Separate keys per invite code so the Pickle invite pages never mix.
-      // / = FCN9P2HT3QDN (pickle_invite_click), /invite-code/ = WNF8F434XM4N (pickle_invite2_click),
+      // / = WNF8F434XM4N·FZTWTR6BV69N (pickle_invite_click), /invite-code/ = WNF8F434XM4N (pickle_invite2_click),
       // /invite-share/ = FZTWTR6BV69N (pickle_invite3_click).
       var href = invite.getAttribute('href') || '';
       var inviteType = href.indexOf('/i/FZTWTR6BV69N') !== -1
